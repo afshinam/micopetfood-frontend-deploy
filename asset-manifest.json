@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.b9eba8e1.css",
-    "main.js": "/static/js/main.7bec5929.js",
+    "main.js": "/static/js/main.bf5c1730.js",
     "admin.css": "/static/css/admin.ee6cd543.chunk.css",
     "admin.js": "/static/js/admin.57c75522.chunk.js",
     "admin-auth.js": "/static/js/admin-auth.15324737.chunk.js",
@@ -13,7 +13,7 @@
     "blog-list.js": "/static/js/blog-list.1d63e6dd.chunk.js",
     "blog-post.js": "/static/js/blog-post.c3773095.chunk.js",
     "how-it-works.js": "/static/js/how-it-works.fc9a9296.chunk.js",
-    "benefits.js": "/static/js/benefits.b8b754d1.chunk.js",
+    "benefits.js": "/static/js/benefits.8ec90155.chunk.js",
     "order-form.js": "/static/js/order-form.318a473b.chunk.js",
     "testimonials.js": "/static/js/testimonials.57ba0da2.chunk.js",
     "faq.js": "/static/js/faq.a0a62f1c.chunk.js",
@@ -25,7 +25,7 @@
     "static/js/245.aefba620.chunk.js": "/static/js/245.aefba620.chunk.js",
     "index.html": "/index.html",
     "main.b9eba8e1.css.map": "/static/css/main.b9eba8e1.css.map",
-    "main.7bec5929.js.map": "/static/js/main.7bec5929.js.map",
+    "main.bf5c1730.js.map": "/static/js/main.bf5c1730.js.map",
     "admin.ee6cd543.chunk.css.map": "/static/css/admin.ee6cd543.chunk.css.map",
     "admin.57c75522.chunk.js.map": "/static/js/admin.57c75522.chunk.js.map",
     "admin-auth.15324737.chunk.js.map": "/static/js/admin-auth.15324737.chunk.js.map",
@@ -37,7 +37,7 @@
     "blog-list.1d63e6dd.chunk.js.map": "/static/js/blog-list.1d63e6dd.chunk.js.map",
     "blog-post.c3773095.chunk.js.map": "/static/js/blog-post.c3773095.chunk.js.map",
     "how-it-works.fc9a9296.chunk.js.map": "/static/js/how-it-works.fc9a9296.chunk.js.map",
-    "benefits.b8b754d1.chunk.js.map": "/static/js/benefits.b8b754d1.chunk.js.map",
+    "benefits.8ec90155.chunk.js.map": "/static/js/benefits.8ec90155.chunk.js.map",
     "order-form.318a473b.chunk.js.map": "/static/js/order-form.318a473b.chunk.js.map",
     "testimonials.57ba0da2.chunk.js.map": "/static/js/testimonials.57ba0da2.chunk.js.map",
     "faq.a0a62f1c.chunk.js.map": "/static/js/faq.a0a62f1c.chunk.js.map",
@@ -50,6 +50,6 @@
   },
   "entrypoints": [
     "static/css/main.b9eba8e1.css",
-    "static/js/main.7bec5929.js"
+    "static/js/main.bf5c1730.js"
   ]
 }
