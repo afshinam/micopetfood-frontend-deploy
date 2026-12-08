@@ -1,9 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.1c90af41.css",
-    "main.js": "/static/js/main.c9af1247.js",
+    "main.css": "/static/css/main.7828580d.css",
+    "main.js": "/static/js/main.bc17df84.js",
     "admin.css": "/static/css/admin.ee6cd543.chunk.css",
-    "admin.js": "/static/js/admin.8d4b1fdb.chunk.js",
+    "admin.js": "/static/js/admin.d5f01444.chunk.js",
     "admin-auth.js": "/static/js/admin-auth.15324737.chunk.js",
     "user-panel.js": "/static/js/user-panel.9e7d722c.chunk.js",
     "user-auth.js": "/static/js/user-auth.15e78627.chunk.js",
@@ -21,16 +21,16 @@
     "faq.js": "/static/js/faq.a0a62f1c.chunk.js",
     "recent-blog.js": "/static/js/recent-blog.9803ac9f.chunk.js",
     "delivery-picker.css": "/static/css/delivery-picker.ee6cd543.chunk.css",
-    "delivery-picker.js": "/static/js/delivery-picker.fff8966b.chunk.js",
+    "delivery-picker.js": "/static/js/delivery-picker.652dfbef.chunk.js",
     "static/js/453.4c34efc3.chunk.js": "/static/js/453.4c34efc3.chunk.js",
     "shop-detail-content.js": "/static/js/shop-detail-content.0cd5bb85.chunk.js",
     "static/js/223.3bc3bbe3.chunk.js": "/static/js/223.3bc3bbe3.chunk.js",
     "static/js/879.80e7a65a.chunk.js": "/static/js/879.80e7a65a.chunk.js",
     "index.html": "/index.html",
-    "main.1c90af41.css.map": "/static/css/main.1c90af41.css.map",
-    "main.c9af1247.js.map": "/static/js/main.c9af1247.js.map",
+    "main.7828580d.css.map": "/static/css/main.7828580d.css.map",
+    "main.bc17df84.js.map": "/static/js/main.bc17df84.js.map",
     "admin.ee6cd543.chunk.css.map": "/static/css/admin.ee6cd543.chunk.css.map",
-    "admin.8d4b1fdb.chunk.js.map": "/static/js/admin.8d4b1fdb.chunk.js.map",
+    "admin.d5f01444.chunk.js.map": "/static/js/admin.d5f01444.chunk.js.map",
     "admin-auth.15324737.chunk.js.map": "/static/js/admin-auth.15324737.chunk.js.map",
     "user-panel.9e7d722c.chunk.js.map": "/static/js/user-panel.9e7d722c.chunk.js.map",
     "user-auth.15e78627.chunk.js.map": "/static/js/user-auth.15e78627.chunk.js.map",
@@ -48,14 +48,14 @@
     "faq.a0a62f1c.chunk.js.map": "/static/js/faq.a0a62f1c.chunk.js.map",
     "recent-blog.9803ac9f.chunk.js.map": "/static/js/recent-blog.9803ac9f.chunk.js.map",
     "delivery-picker.ee6cd543.chunk.css.map": "/static/css/delivery-picker.ee6cd543.chunk.css.map",
-    "delivery-picker.fff8966b.chunk.js.map": "/static/js/delivery-picker.fff8966b.chunk.js.map",
+    "delivery-picker.652dfbef.chunk.js.map": "/static/js/delivery-picker.652dfbef.chunk.js.map",
     "453.4c34efc3.chunk.js.map": "/static/js/453.4c34efc3.chunk.js.map",
     "shop-detail-content.0cd5bb85.chunk.js.map": "/static/js/shop-detail-content.0cd5bb85.chunk.js.map",
     "223.3bc3bbe3.chunk.js.map": "/static/js/223.3bc3bbe3.chunk.js.map",
     "879.80e7a65a.chunk.js.map": "/static/js/879.80e7a65a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1c90af41.css",
-    "static/js/main.c9af1247.js"
+    "static/css/main.7828580d.css",
+    "static/js/main.bc17df84.js"
   ]
 }
